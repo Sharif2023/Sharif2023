@@ -192,22 +192,6 @@ Full-Stack Software Developer with hands-on experience developing and deploying 
 
 ---
 
-### 🎓 Education
-
-| Degree | Institution | Duration |
-|---|---|---|
-| B.Sc. in Computer Science & Engineering | United International University, Dhaka | 2022 – 2026 |
-| Higher Secondary Certificate (Science) | Kabi Nazrul Govt. College, Dhaka | 2018 – 2020 |
-| Secondary School Certificate (Science) | KPB School & College, Dhaka | 2016 – 2018 |
-
----
-
-### 🌐 Languages
-
-**Bangla:** Native / Fluent &nbsp;|&nbsp; **English:** Working Proficiency
-
----
-
 ### 📫 Connect with Me
 
 <p align="center">
